@@ -56,7 +56,6 @@ export default function DetailPage() {
       <div className="container detail-content-container">
         <div className="row justify-content-center">
           <div className="col-lg-10">
-            {/* Pannello Informativo Sospeso (Floating Info Box) */}
             <div className="info-floating-card shadow-lg p-4 mb-5">
               <div className="row align-items-center">
                 <div className="col-md-8">
